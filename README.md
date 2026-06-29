@@ -134,3 +134,22 @@ The file will look like this after adding todos:
 ```
 
 Data persists across server restarts automatically.
+
+## Git Commands Used to push
+
+```bash
+# Initialize git repository
+git init
+
+# Stage all files
+git add .
+
+# First commit
+git commit -m "Ziptrrip Todo App - initial commit"
+
+# Add remote origin
+git remote add origin https://github.com/VibeenaR/ziptrrip-todo.git
+
+# Push to GitHub
+git push -u origin main
+```
